@@ -142,6 +142,10 @@ jobs:
           SKIP_GEMINI: ${{ github.event_name == 'schedule' && 'false' || github.event.inputs.skip_gemini || 'false' }}
           DRY_RUN: ${{ github.event_name == 'schedule' && 'false' || github.event.inputs.dry_run || 'true' }}
           MAX_GEMINI_CALLS: ${{ github.event.inputs.max_gemini_calls || '40' }}
+          GEMINI_RETRY_MAX: "4"
+          GEMINI_RETRY_BASE_MS: "15000"
+          GEMINI_RETRY_MAX_MS: "120000"
+          GEMINI_TIMEOUT_MS: "120000"
 
           PDF_FALLBACK_ENABLED: "true"
           PDF_PREFILTER_PAGES: "3"
@@ -151,6 +155,8 @@ jobs:
 
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          # Optional secret override; the default fallback is a free-tier Flash-Lite model.
+          GEMINI_FALLBACK_MODEL: ${{ secrets.GEMINI_FALLBACK_MODEL || 'gemini-2.5-flash-lite' }}
 
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
