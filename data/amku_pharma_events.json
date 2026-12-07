@@ -1,5 +1,357 @@
 [
   {
+    "event_key": "case_started|case|126-26.13/135-25",
+    "event_type": "case_started",
+    "period_mode": "weekly",
+    "period_from": "2026-11-30",
+    "period_to": "2026-12-06",
+    "publication_date": "2026-12-04",
+    "publication_datetime": "2026-12-04 13:21:00",
+    "timeline_day": "04.12.2026",
+    "title": "До уваги: ТОВ «МАРКЕТ УНІВЕРСАЛ ЛТД» (ідентифікаційний код юридичної особи 13838294), ТОВ «УЖФАРМ» (ідентифікаційний код юридичної особи 22102876), ТОВ «ДА СІГНА ХМЕЛЬНИЦЬКИЙ» (ідентифікаційний код юридичної особи 43334426), ТОВ «ДА СІГНА ТЕРНОПІЛЬ»",
+    "timeline_title": "До уваги: ТОВ «МАРКЕТ УНІВЕРСАЛ ЛТД» (ідентифікаційний код юридичної особи 13838294), ТОВ «УЖФАРМ» (ідентифікаційний код юридичної особи 22102876), ТОВ «ДА СІГНА ХМЕЛЬНИЦЬКИЙ» (ідентифікаційний код юридичної особи 43334426), ТОВ «ДА СІГНА ТЕРНОПІЛЬ»",
+    "url": "https://amcu.gov.ua/news/do-uvahy-tov-market-universal-ltd-identyfikatsiinyi-kod-iurydychnoi-osoby-13838294-tov-uzhfarm-identyfikatsiinyi-kod-iurydychnoi-osoby-22102876-tov-da-sihna-khmelnytskyi-identyfikatsiinyi-kod",
+    "source": "posts",
+    "source_tags": [
+      "розгляд справ"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": true,
+      "decision_adopted": false,
+      "recommendation_issued": false,
+      "procedural_update": true
+    },
+    "sector": "pharmacy_retail",
+    "case_numbers": [
+      "126-26.13/135-25"
+    ],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "ТОВ «МАРКЕТ УНІВЕРСАЛ ЛТД»",
+      "ТОВ «УЖФАРМ»",
+      "ТОВ «ДА СІГНА ХМЕЛЬНИЦЬКИЙ»",
+      "ТОВ «ДА СІГНА ТЕРНОПІЛЬ»",
+      "ТОВ «ФАРМАСІТІ»",
+      "аптечна група (мережа) «Здорова Родина»",
+      "аптечна група (мережа) «АПТЕКА МАГНОЛІЯ»",
+      "аптечна група (мережа) «СІРІУС95»",
+      "аптечна група (мережа) «Подорожник»",
+      "аптечна група (мережа) «Фармастор»",
+      "аптечна група (мережа) «9-1-1»",
+      "ТОВ «КОМПАНІЯ ФАРМ-СОЮЗ»",
+      "ТОВ «СОЦІАЛЬНА МЕРЕЖА»",
+      "ТОВ «ДА СІГНА ЛЬВІВ»",
+      "ТОВ «ДА СІГНА ВОЛИНЬ»",
+      "ТОВ «ДА СІГНА ЧЕРНІВЦІ»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": "Закон України «Про захист економічної конкуренції»",
+      "article": "ст. 50, ст. 6",
+      "point": "п. 1 ст. 50",
+      "text": "антиконкурентні узгоджені дії, що полягають в обмеженні обсягів реалізації лікарських засобів"
+    },
+    "outcome": "procedural",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "АМКУ розпочав розгляд справи щодо низки аптечних мереж за підозрою в антиконкурентних узгоджених діях на ринку лікарських засобів.",
+    "short_description": "Справа стосується можливого обмеження обсягів реалізації лікарських засобів, до участі у якій залучено низку суб'єктів господарювання як співвідповідачів.",
+    "source_excerpt": "розпорядженням заступника Голови Антимонопольного комітету України - державного уповноваженого від 02.10.2025 № 09/208-р розпочато розгляд справи № 126-26.13/135-25 за ознаками вчинення аптечною групою (мережею) «АПТЕКА МАГНОЛІЯ», аптечною групою (мережею) «СІРІУС95», аптечною групою (мережею) «Подорожник», аптечною групою (мережею) «Фармастор», аптечною групою (мережею) «9-1-1» порушення законодавства про захист економічної конкуренції, передбаченого пунктом 1 статті 50 та частиною першою статті 6 Закону України «Про захист економічної конкуренції» у вигляді антиконкурентних узгоджених дій, що полягають в обмеженні обсягів реалізації лікарських засобів",
+    "confidence": "high",
+    "page_text_sha256": "7b085df3ccad8cc8ff3ad39e5fcd9ef560bdf9afac4216479f40daa7a04af969",
+    "analyzed_at": "2026-12-07T13:45:18.892Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-07T13:45:18.892Z"
+    }
+  },
+  {
+    "event_key": "case_procedural_update|case|127-26.4/37-24",
+    "event_type": "case_procedural_update",
+    "period_mode": "weekly",
+    "period_from": "2026-11-30",
+    "period_to": "2026-12-06",
+    "publication_date": "2026-12-03",
+    "publication_datetime": "2026-12-03 10:08:00",
+    "timeline_day": "03.12.2026",
+    "title": "Проєкт порядку денного засідання АМКУ 03.12.2026",
+    "timeline_title": "Проєкт порядку денного засідання АМКУ 03.12.2026",
+    "url": "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-03122026",
+    "source": "posts",
+    "source_tags": [
+      "порядок денний",
+      "рішення та розпорядження АМКУ"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": false,
+      "recommendation_issued": false,
+      "procedural_update": true
+    },
+    "sector": "pharmacy_retail",
+    "case_numbers": [
+      "127-26.4/37-24"
+    ],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "ТОВ «ПЕРША ФАРМАЦІЯ ПОЛТАВИ»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": "Закон України «Про захист від недобросовісної конкуренції»",
+      "article": "15-1",
+      "point": null,
+      "text": "поширення невизначеному колу осіб інформації, що вводить в оману"
+    },
+    "outcome": "violation_found",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "АМКУ розглянув справу щодо поширення ТОВ «ПЕРША ФАРМАЦІЯ ПОЛТАВИ» інформації, що вводить в оману.",
+    "short_description": "",
+    "source_excerpt": "17. Про результати розгляду справи № 127-26.4/37-24 про порушення ТОВ «ПЕРША ФАРМАЦІЯ ПОЛТАВИ» законодавства про захист від недобросовісної конкуренції, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції», у вигляді поширення невизначеному колу осіб інформації, що вводить в оману.",
+    "confidence": "high",
+    "page_text_sha256": "a0a25fbacedba414ea8340f608119b45004d757da722b5971875011a0c23e478",
+    "analyzed_at": "2026-12-07T13:51:03.493Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-07T13:51:03.493Z"
+    }
+  },
+  {
+    "event_key": "case_procedural_update|case|127-26.4/119-26",
+    "event_type": "case_procedural_update",
+    "period_mode": "weekly",
+    "period_from": "2026-11-30",
+    "period_to": "2026-12-06",
+    "publication_date": "2026-12-03",
+    "publication_datetime": "2026-12-03 10:08:00",
+    "timeline_day": "03.12.2026",
+    "title": "Проєкт порядку денного засідання АМКУ 03.12.2026",
+    "timeline_title": "Проєкт порядку денного засідання АМКУ 03.12.2026",
+    "url": "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-03122026",
+    "source": "posts",
+    "source_tags": [
+      "порядок денний",
+      "рішення та розпорядження АМКУ"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": false,
+      "recommendation_issued": false,
+      "procedural_update": true
+    },
+    "sector": "medicines",
+    "case_numbers": [
+      "127-26.4/119-26"
+    ],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "ТОВ «Софарма Україна»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": "Закон України «Про захист від недобросовісної конкуренції»",
+      "article": "15-1",
+      "point": null,
+      "text": "поширення невизначеному колу осіб інформації, що вводить в оману стосовно дієтичної добавки"
+    },
+    "outcome": "violation_found",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "АМКУ розглянув справу щодо поширення ТОВ «Софарма Україна» інформації, що вводить в оману стосовно дієтичної добавки «Бронхолітин фіто».",
+    "short_description": "",
+    "source_excerpt": "18. Про результати розгляду справи № 127-26.4/119-26 про порушення ТОВ «Софарма Україна» законодавства про захист від недобросовісної конкуренції, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції», у вигляді поширення невизначеному колу осіб інформації, що вводить в оману стосовно дієтичної добавки «Бронхолітин фіто».",
+    "confidence": "high",
+    "page_text_sha256": "a0a25fbacedba414ea8340f608119b45004d757da722b5971875011a0c23e478",
+    "analyzed_at": "2026-12-07T13:51:03.494Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-07T13:51:03.494Z"
+    }
+  },
+  {
+    "event_key": "case_procedural_update|url|https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-03122026|2",
+    "event_type": "case_procedural_update",
+    "period_mode": "weekly",
+    "period_from": "2026-11-30",
+    "period_to": "2026-12-06",
+    "publication_date": "2026-12-03",
+    "publication_datetime": "2026-12-03 10:08:00",
+    "timeline_day": "03.12.2026",
+    "title": "Проєкт порядку денного засідання АМКУ 03.12.2026",
+    "timeline_title": "Проєкт порядку денного засідання АМКУ 03.12.2026",
+    "url": "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-03122026",
+    "source": "posts",
+    "source_tags": [
+      "порядок денний",
+      "рішення та розпорядження АМКУ"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": false,
+      "recommendation_issued": false,
+      "procedural_update": true
+    },
+    "sector": "medicines",
+    "case_numbers": [],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "ПрАТ «КИЇВСЬКИЙ ВІТАМІННИЙ ЗАВОД»"
+    ],
+    "recommendation_addressees": [
+      "ПрАТ «КИЇВСЬКИЙ ВІТАМІННИЙ ЗАВОД»"
+    ],
+    "qualification": {
+      "law": "Закон України «Про захист від недобросовісної конкуренції»",
+      "article": "15-1",
+      "point": null,
+      "text": "поширення інформації, що вводить в оману щодо лікарського засобу"
+    },
+    "outcome": "recommendation",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "АМКУ надасть рекомендації ПрАТ «КИЇВСЬКИЙ ВІТАМІННИЙ ЗАВОД» щодо припинення поширення інформації, що вводить в оману стосовно лікарського засобу «КОРВАЛМЕНТ®».",
+    "short_description": "",
+    "source_excerpt": "19. Про надання ПрАТ «КИЇВСЬКИЙ ВІТАМІННИЙ ЗАВОД» рекомендацій Антимонопольного комітету України щодо припинення дій, які містять ознаки порушення законодавства про захист від недобросовісної конкуренції, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції», у вигляді поширення інформації, що вводить в оману щодо лікарського засобу «КОРВАЛМЕНТ®», у порядку, передбаченому статтею 46 Закону України «Про захист економічної конкуренції».",
+    "confidence": "high",
+    "page_text_sha256": "a0a25fbacedba414ea8340f608119b45004d757da722b5971875011a0c23e478",
+    "analyzed_at": "2026-12-07T13:51:03.495Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-07T13:51:03.495Z"
+    }
+  },
+  {
+    "event_key": "case_procedural_update|url|https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-03122026|3",
+    "event_type": "case_procedural_update",
+    "period_mode": "weekly",
+    "period_from": "2026-11-30",
+    "period_to": "2026-12-06",
+    "publication_date": "2026-12-03",
+    "publication_datetime": "2026-12-03 10:08:00",
+    "timeline_day": "03.12.2026",
+    "title": "Проєкт порядку денного засідання АМКУ 03.12.2026",
+    "timeline_title": "Проєкт порядку денного засідання АМКУ 03.12.2026",
+    "url": "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-03122026",
+    "source": "posts",
+    "source_tags": [
+      "порядок денний",
+      "рішення та розпорядження АМКУ"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": false,
+      "recommendation_issued": false,
+      "procedural_update": true
+    },
+    "sector": "medicines",
+    "case_numbers": [],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "АТ «Фармак»"
+    ],
+    "recommendation_addressees": [
+      "АТ «Фармак»"
+    ],
+    "qualification": {
+      "law": "Закон України «Про захист від недобросовісної конкуренції»",
+      "article": "15-1",
+      "point": null,
+      "text": "поширення інформації, що вводить в оману щодо лікарських засобів"
+    },
+    "outcome": "recommendation",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "АМКУ надасть рекомендації АТ «Фармак» щодо припинення поширення інформації, що вводить в оману стосовно лікарських засобів «Зіпелор».",
+    "short_description": "",
+    "source_excerpt": "20. Про надання АТ «Фармак» рекомендацій Антимонопольного комітету України щодо припинення дій, які містять ознаки порушення законодавства про захист від недобросовісної конкуренції, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції», у вигляді поширення інформації, що вводить в оману щодо лікарських засобів «Зіпелор», у порядку, передбаченому статтею 46 Закону України «Про захист економічної конкуренції».",
+    "confidence": "high",
+    "page_text_sha256": "a0a25fbacedba414ea8340f608119b45004d757da722b5971875011a0c23e478",
+    "analyzed_at": "2026-12-07T13:51:03.496Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-07T13:51:03.496Z"
+    }
+  },
+  {
+    "event_key": "case_procedural_update|url|https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-03122026|4",
+    "event_type": "case_procedural_update",
+    "period_mode": "weekly",
+    "period_from": "2026-11-30",
+    "period_to": "2026-12-06",
+    "publication_date": "2026-12-03",
+    "publication_datetime": "2026-12-03 10:08:00",
+    "timeline_day": "03.12.2026",
+    "title": "Проєкт порядку денного засідання АМКУ 03.12.2026",
+    "timeline_title": "Проєкт порядку денного засідання АМКУ 03.12.2026",
+    "url": "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-03122026",
+    "source": "posts",
+    "source_tags": [
+      "порядок денний",
+      "рішення та розпорядження АМКУ"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": false,
+      "recommendation_issued": false,
+      "procedural_update": true
+    },
+    "sector": "medicines",
+    "case_numbers": [],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "компанія «Євро Лайфкер Прайвіт Лімітед»",
+      "представництво «Євро Лайфкер Прайвіт Лімітед»"
+    ],
+    "recommendation_addressees": [
+      "компанія «Євро Лайфкер Прайвіт Лімітед»",
+      "представництво «Євро Лайфкер Прайвіт Лімітед»"
+    ],
+    "qualification": {
+      "law": "Закон України «Про захист від недобросовісної конкуренції»",
+      "article": "15-1",
+      "point": null,
+      "text": "поширення інформації, що вводить в оману щодо лікарських засобів"
+    },
+    "outcome": "recommendation",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "АМКУ надасть рекомендації компанії «Євро Лайфкер Прайвіт Лімітед» щодо припинення поширення інформації, що вводить в оману стосовно лікарських засобів «Єврофаст».",
+    "short_description": "",
+    "source_excerpt": "21. Про надання компанії «Євро Лайфкер Прайвіт Лімітед» (Індія), представництву «Євро Лайфкер Прайвіт Лімітед» рекомендацій Антимонопольного комітету України щодо припинення дій, які містять ознаки порушення законодавства про захист від недобросовісної конкуренції, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції», у вигляді поширення інформації, що вводить в оману щодо лікарських засобів «Єврофаст», у порядку, передбаченому статтею 46 Закону України «Про захист економічної конкуренції».",
+    "confidence": "high",
+    "page_text_sha256": "a0a25fbacedba414ea8340f608119b45004d757da722b5971875011a0c23e478",
+    "analyzed_at": "2026-12-07T13:51:03.497Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-07T13:51:03.497Z"
+    }
+  },
+  {
     "event_key": "case_decided|url|https://amcu.gov.ua/news/amku-oshtrafuvav-dvi-kompanii-za-poshyrennia-nepravdyvoi-informatsii-pro-vlastyvosti-diietychnykh-dobavok|0",
     "event_type": "case_decided",
     "period_mode": "weekly",
@@ -376,61 +728,6 @@
       "model": "gemini-3.1-flash-lite",
       "skipped": false,
       "analyzed_at": "2026-11-23T18:07:45.991Z"
-    }
-  },
-  {
-    "event_key": "case_procedural_update|case|127-26.4/37-24",
-    "event_type": "case_procedural_update",
-    "period_mode": "weekly",
-    "period_from": "2026-11-09",
-    "period_to": "2026-11-15",
-    "publication_date": "2026-11-13",
-    "publication_datetime": "2026-11-13 15:58:00",
-    "timeline_day": "13.11.2026",
-    "title": "Інформація щодо попередніх висновків у справі № 127-26.4/37-24 про порушення законодавства про захист від недобросовісної конкуренції та розгляду зазначеної справи на засіданні АМКУ",
-    "timeline_title": "Інформація щодо попередніх висновків у справі № 127-26.4/37-24 про порушення законодавства про захист від недобросовісної конкуренції та розгляду зазначеної справи на засіданні АМКУ",
-    "url": "https://amcu.gov.ua/news/informatsiia-shchodo-poperednikh-vysnovkiv-u-spravi-127-26437-24-pro-porushennia-zakonodavstva-pro-zakhyst-vid-nedobrosovisnoi-konkurentsii-ta-rozghliadu-zaznachenoi-spravy-na-zasidanni-amku",
-    "source": "posts",
-    "source_tags": [
-      "інформація про попередні висновки у справі"
-    ],
-    "discovery_source": "html",
-    "source_document_url": null,
-    "facts": {
-      "case_started": false,
-      "decision_adopted": false,
-      "recommendation_issued": false,
-      "procedural_update": true
-    },
-    "sector": "pharmacy_retail",
-    "case_numbers": [
-      "127-26.4/37-24"
-    ],
-    "decision_number": null,
-    "decision_date": null,
-    "subjects": [
-      "ТОВ «ПЕРША ФАРМАЦІЯ ПОЛТАВИ»"
-    ],
-    "recommendation_addressees": [],
-    "qualification": {
-      "law": "Закон України «Про захист від недобросовісної конкуренції»",
-      "article": "15-1",
-      "point": null,
-      "text": "поширення інформації, що вводить в оману"
-    },
-    "outcome": "procedural",
-    "fine_imposed": false,
-    "fine_amount_uah": null,
-    "headline": "АМКУ оприлюднив попередні висновки у справі проти ТОВ «ПЕРША ФАРМАЦІЯ ПОЛТАВИ» щодо неправдивої інформації про ціни в аптеці.",
-    "short_description": "Компанію звинувачують у використанні вивіски «АПТЕКА ОПТОВИХ ЦІН» та закликів про найнижчі ціни, що вводить споживачів в оману.",
-    "source_excerpt": "Визнати, що товариство з обмеженою відповідальністю «ПЕРША ФАРМАЦІЯ ПОЛТАВИ» (ідентифікаційний код юридичної особи «інформація, доступ до якої обмежено» ) вчинило порушення, передбачене статтею 15-1 Закону України «Про захист від недобросовісної конкуренції», у вигляді поширення інформації, що вводить в оману, шляхом повідомлення невизначеному колу осіб на фасаді аптечного закладу № 5 за адресою: «інформація, доступ до якої обмежено» неправдивих відомостей: «АПТЕКА ОПТОВИХ ЦІН»",
-    "confidence": "high",
-    "page_text_sha256": "bf009760ae710b3a216f385e0eff65c77c7664447d7942bcfb5316fea1184024",
-    "analyzed_at": "2026-11-16T12:41:41.180Z",
-    "analysis": {
-      "model": "gemini-3.1-flash-lite",
-      "skipped": false,
-      "analyzed_at": "2026-11-16T12:41:41.180Z"
     }
   },
   {
