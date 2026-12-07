@@ -45,7 +45,7 @@ const MAX_PDFS_PER_PAGE = intEnv('MAX_PDFS_PER_PAGE', 3);
 const MAX_PDF_BYTES = intEnv('MAX_PDF_BYTES', 25_000_000);
 
 const GEMINI_MODEL = env('GEMINI_MODEL', 'gemini-3.1-flash-lite');
-const GEMINI_FALLBACK_MODEL = env('GEMINI_FALLBACK_MODEL', 'gemini-2.5-flash-lite');
+const GEMINI_FALLBACK_MODEL = env('GEMINI_FALLBACK_MODEL', 'gemini-3.5-flash-lite');
 const GEMINI_RETRY_MAX = intEnv('GEMINI_RETRY_MAX', 4);
 const GEMINI_RETRY_BASE_MS = intEnv('GEMINI_RETRY_BASE_MS', 15_000);
 const GEMINI_RETRY_MAX_MS = intEnv('GEMINI_RETRY_MAX_MS', 120_000);
