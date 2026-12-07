@@ -45,7 +45,11 @@ const MAX_PDFS_PER_PAGE = intEnv('MAX_PDFS_PER_PAGE', 3);
 const MAX_PDF_BYTES = intEnv('MAX_PDF_BYTES', 25_000_000);
 
 const GEMINI_MODEL = env('GEMINI_MODEL', 'gemini-3.1-flash-lite');
-const GEMINI_RETRY_MAX = intEnv('GEMINI_RETRY_MAX', 3);
+const GEMINI_FALLBACK_MODEL = env('GEMINI_FALLBACK_MODEL', 'gemini-2.5-flash-lite');
+const GEMINI_RETRY_MAX = intEnv('GEMINI_RETRY_MAX', 4);
+const GEMINI_RETRY_BASE_MS = intEnv('GEMINI_RETRY_BASE_MS', 15_000);
+const GEMINI_RETRY_MAX_MS = intEnv('GEMINI_RETRY_MAX_MS', 120_000);
+const GEMINI_TIMEOUT_MS = intEnv('GEMINI_TIMEOUT_MS', 120_000);
 const GEMINI_RETRY_BUFFER_MS = intEnv('GEMINI_RETRY_BUFFER_MS', 1500);
 
 const EMAIL_SUBJECT_PREFIX = env('EMAIL_SUBJECT_PREFIX', 'Тижневий вісник АМКУ');
@@ -1170,9 +1174,6 @@ async function analyzeWithGemini(page) {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) throw new Error('GEMINI_API_KEY is required unless SKIP_GEMINI=true');
 
-  const url =
-    `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(GEMINI_MODEL)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-
   const body = {
     contents: [{ role: 'user', parts: [{ text: buildGeminiPrompt(page) }] }],
     generationConfig: {
@@ -1181,41 +1182,83 @@ async function analyzeWithGemini(page) {
     }
   };
 
+  const models = [GEMINI_MODEL];
+  if (GEMINI_FALLBACK_MODEL && GEMINI_FALLBACK_MODEL !== GEMINI_MODEL) {
+    models.push(GEMINI_FALLBACK_MODEL);
+  }
+
   let lastError = null;
 
-  for (let attempt = 0; attempt <= GEMINI_RETRY_MAX; attempt += 1) {
-    const res = await fetch(url, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(body)
-    });
+  for (let modelIndex = 0; modelIndex < models.length; modelIndex += 1) {
+    const model = models[modelIndex];
+    const url =
+      `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+    let shouldTryFallback = false;
 
-    const payload = await res.json().catch(() => null);
+    for (let attempt = 0; attempt <= GEMINI_RETRY_MAX; attempt += 1) {
+      let res;
+      try {
+        res = await fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(body),
+          signal: AbortSignal.timeout(GEMINI_TIMEOUT_MS)
+        });
+      } catch (err) {
+        lastError = new Error(`Gemini network/timeout error for ${model}: ${err.message || err}`);
+        if (attempt < GEMINI_RETRY_MAX) {
+          const waitMs = geminiBackoffMs(attempt);
+          console.warn(`Gemini network error. Retry ${attempt + 1}/${GEMINI_RETRY_MAX} for ${model} after ${Math.ceil(waitMs / 1000)}s.`);
+          await sleep(waitMs);
+          continue;
+        }
+        shouldTryFallback = true;
+        break;
+      }
 
-    if (res.ok) {
-      const rawText =
-        payload?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('\n') || '';
-      return parseJsonLenient(rawText);
+      const payload = await res.json().catch(() => null);
+
+      if (res.ok) {
+        const rawText =
+          payload?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('\n') || '';
+        const analysis = parseJsonLenient(rawText);
+        if (!analysis || typeof analysis !== 'object' || Array.isArray(analysis)) {
+          throw new Error(`Gemini returned JSON with an unexpected top-level type for ${model}`);
+        }
+        analysis._model_used = model;
+        if (model !== GEMINI_MODEL) console.warn(`Gemini fallback model succeeded: ${model}`);
+        return analysis;
+      }
+
+      const message = `Gemini HTTP ${res.status}: ${JSON.stringify(payload).slice(0, 1200)}`;
+      lastError = new Error(message);
+
+      if ((res.status === 429 || payload?.error?.status === 'RESOURCE_EXHAUSTED') && attempt < GEMINI_RETRY_MAX) {
+        const waitMs = parseGeminiRetryDelayMs(payload) ?? geminiBackoffMs(attempt);
+        console.warn(`Gemini quota error. Retry ${attempt + 1}/${GEMINI_RETRY_MAX} for ${model} after ${Math.ceil(waitMs / 1000)}s.`);
+        await sleep(waitMs);
+        continue;
+      }
+
+      if (res.status >= 500) {
+        if (attempt < GEMINI_RETRY_MAX) {
+          const waitMs = geminiBackoffMs(attempt, payload);
+          console.warn(`Gemini server error (HTTP ${res.status}). Retry ${attempt + 1}/${GEMINI_RETRY_MAX} for ${model} after ${Math.ceil(waitMs / 1000)}s.`);
+          await sleep(waitMs);
+          continue;
+        }
+        shouldTryFallback = true;
+        break;
+      }
+
+      throw lastError;
     }
 
-    const message = `Gemini HTTP ${res.status}: ${JSON.stringify(payload).slice(0, 1200)}`;
-    lastError = new Error(message);
-
-    if ((res.status === 429 || payload?.error?.status === 'RESOURCE_EXHAUSTED') && attempt < GEMINI_RETRY_MAX) {
-      const waitMs = parseGeminiRetryDelayMs(payload);
-      console.warn(`Gemini quota error. Retry ${attempt + 1}/${GEMINI_RETRY_MAX} after ${Math.ceil(waitMs / 1000)}s.`);
-      await sleep(waitMs);
+    if (shouldTryFallback && modelIndex + 1 < models.length) {
+      console.warn(`Primary Gemini model ${model} remains unavailable; trying fallback ${models[modelIndex + 1]}.`);
       continue;
     }
-
-    if (res.status >= 500 && attempt < GEMINI_RETRY_MAX) {
-      const waitMs = 10_000 + GEMINI_RETRY_BUFFER_MS;
-      console.warn(`Gemini server error. Retry ${attempt + 1}/${GEMINI_RETRY_MAX} after ${Math.ceil(waitMs / 1000)}s.`);
-      await sleep(waitMs);
-      continue;
-    }
-
-    throw lastError;
+    break;
   }
 
   throw lastError || new Error('Gemini request failed');
@@ -1227,13 +1270,22 @@ function parseGeminiRetryDelayMs(payload) {
 
   if (typeof retryDelay === 'string') {
     const seconds = retryDelay.match(/^([\d.]+)s$/i);
-    if (seconds) return Math.ceil(Number(seconds[1]) * 1000) + GEMINI_RETRY_BUFFER_MS;
+    if (seconds) return Math.min(Math.ceil(Number(seconds[1]) * 1000), GEMINI_RETRY_MAX_MS) + GEMINI_RETRY_BUFFER_MS;
 
     const millis = retryDelay.match(/^([\d.]+)ms$/i);
-    if (millis) return Math.ceil(Number(millis[1])) + GEMINI_RETRY_BUFFER_MS;
+    if (millis) return Math.min(Math.ceil(Number(millis[1])), GEMINI_RETRY_MAX_MS) + GEMINI_RETRY_BUFFER_MS;
   }
 
-  return 60_000 + GEMINI_RETRY_BUFFER_MS;
+  return null;
+}
+
+function geminiBackoffMs(retryIndex, payload = null) {
+  const serverDelay = parseGeminiRetryDelayMs(payload);
+  const exponentialDelay = Math.min(GEMINI_RETRY_BASE_MS * (2 ** retryIndex), GEMINI_RETRY_MAX_MS);
+  const jitter = Math.floor(Math.random() * 1500);
+  return Math.max(serverDelay ?? 0, exponentialDelay)
+    + (serverDelay === null ? GEMINI_RETRY_BUFFER_MS : 0)
+    + jitter;
 }
 
 function parseJsonLenient(rawText) {
@@ -1564,7 +1616,7 @@ function normalizeEvents(analysis, page, period) {
       page_text_sha256: page.text_sha256,
       analyzed_at: new Date().toISOString(),
       analysis: {
-        model: SKIP_GEMINI ? null : GEMINI_MODEL,
+        model: SKIP_GEMINI ? null : (analysis._model_used || GEMINI_MODEL),
         skipped: SKIP_GEMINI,
         analyzed_at: new Date().toISOString()
       }
@@ -2255,6 +2307,11 @@ async function main() {
     await writeJson(STATE_PATH, state);
   } else {
     console.log('DRY_RUN=true: files were not written.');
+  }
+
+  if (!runComplete) {
+    console.error('Exiting with failure so the workflow will not commit incomplete digest data.');
+    process.exitCode = 1;
   }
 }
 
