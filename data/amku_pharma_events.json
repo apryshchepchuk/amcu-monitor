@@ -1,5 +1,287 @@
 [
   {
+    "event_key": "case_procedural_update|case|127-26.4/120-25",
+    "event_type": "case_procedural_update",
+    "period_mode": "weekly",
+    "period_from": "2026-12-07",
+    "period_to": "2026-12-13",
+    "publication_date": "2026-12-11",
+    "publication_datetime": "2026-12-11 18:10:00",
+    "timeline_day": "11.12.2026",
+    "title": "Інформація щодо попередніх висновків у справі № 127-26.4/120-25 про порушення законодавства про захист від недобросовісної конкуренції та розгляд зазначеної справи на засіданні Антимонопольного комітету України",
+    "timeline_title": "Інформація щодо попередніх висновків у справі № 127-26.4/120-25 про порушення законодавства про захист від недобросовісної конкуренції та розгляд зазначеної справи на засіданні Антимонопольного комітету України",
+    "url": "https://amcu.gov.ua/news/informatsiia-shchodo-poperednikh-vysnovkiv-u-spravi-127-264120-25-pro-porushennia-zakonodavstva-pro-zakhyst-vid-nedobrosovisnoi-konkurentsii-ta-rozghliad-zaznachenoi-spravy-na-zasidanni",
+    "source": "posts",
+    "source_tags": [
+      "інформація про попередні висновки у справі"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": false,
+      "recommendation_issued": false,
+      "procedural_update": true
+    },
+    "sector": "dietary_supplements",
+    "case_numbers": [
+      "127-26.4/120-25"
+    ],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "ТОВ «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": "Закон України «Про захист від недобросовісної конкуренції»",
+      "article": "15-1",
+      "point": null,
+      "text": "поширення інформації, що вводить в оману"
+    },
+    "outcome": "procedural",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "Антимонопольний комітет України оприлюднив попередні висновки у справі щодо поширення ТОВ «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА» інформації, що вводить в оману, стосовно дієтичної добавки «Флавія®».",
+    "short_description": "АМКУ вбачає ознаки порушення у розміщенні на упаковці та вебсайті неправдивих відомостей про лікувальні властивості дієтичної добавки, зокрема щодо її здатності позбавляти від конкрементів у нирках та сечовидільних шляхах.",
+    "source_excerpt": "За результатами розслідування справи № 127-26.4/120-25 про порушення товариством з обмеженою відповідальністю «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА» ... порушення, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції», у вигляді поширення інформації, що вводить в оману, складено подання з попередніми висновками",
+    "confidence": "high",
+    "page_text_sha256": "b28a93d716f1e9d7d60e74d83709fe7091c49feb4b15a8f98fa56cfdad7179d2",
+    "analyzed_at": "2026-12-14T20:45:43.314Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-14T20:45:43.314Z"
+    }
+  },
+  {
+    "event_key": "case_decided|url|https://amcu.gov.ua/news/informatsiia-pro-rishennia-amku-10122026|0",
+    "event_type": "case_decided",
+    "period_mode": "weekly",
+    "period_from": "2026-12-07",
+    "period_to": "2026-12-13",
+    "publication_date": "2026-12-10",
+    "publication_datetime": "2026-12-10 16:29:00",
+    "timeline_day": "10.12.2026",
+    "title": "Інформація про рішення АМКУ 10.12.2026",
+    "timeline_title": "Інформація про рішення АМКУ 10.12.2026",
+    "url": "https://amcu.gov.ua/news/informatsiia-pro-rishennia-amku-10122026",
+    "source": "posts",
+    "source_tags": [
+      "рішення та розпорядження АМКУ"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": true,
+      "recommendation_issued": false,
+      "procedural_update": false
+    },
+    "sector": "dietary_supplements",
+    "case_numbers": [],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "ТОВ «ВАЛАРТІН ФАРМА»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": "Закон України «Про захист від недобросовісної конкуренції»",
+      "article": "15-1",
+      "point": null,
+      "text": "поширення інформації, що вводить в оману"
+    },
+    "outcome": "violation_found",
+    "fine_imposed": true,
+    "fine_amount_uah": 2637148,
+    "headline": "АМКУ оштрафував ТОВ «ВАЛАРТІН ФАРМА» на 2 637 148 грн за поширення інформації, що вводить в оману щодо дієтичної добавки «ГЕПАРИЗИН».",
+    "short_description": "",
+    "source_excerpt": "Оштрафовано ТОВ «ВАЛАРТІН ФАРМА» на 2 637 148 грн за вчинення порушення законодавства про захист від недобросовісної конкуренції, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції» у вигляді поширення невизначеному колу осіб інформації, що вводить в оману щодо дієтичної добавки під позначенням «ГЕПАРИЗИН».",
+    "confidence": "high",
+    "page_text_sha256": "59e108fe5fb7e3ae08e52bb04c336623f069e1d96aa82fb029fdeb9acf5c4e2c",
+    "analyzed_at": "2026-12-14T20:45:47.525Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-14T20:45:47.526Z"
+    }
+  },
+  {
+    "event_key": "case_procedural_update|case|127-26.4/116-26",
+    "event_type": "case_procedural_update",
+    "period_mode": "weekly",
+    "period_from": "2026-12-07",
+    "period_to": "2026-12-13",
+    "publication_date": "2026-12-10",
+    "publication_datetime": "2026-12-10 09:45:00",
+    "timeline_day": "10.12.2026",
+    "title": "Проєкт порядку денного засідання АМКУ 10.12.2026",
+    "timeline_title": "Проєкт порядку денного засідання АМКУ 10.12.2026",
+    "url": "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-10122026",
+    "source": "posts",
+    "source_tags": [
+      "порядок денний",
+      "рішення та розпорядження АМКУ"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": false,
+      "recommendation_issued": false,
+      "procedural_update": true
+    },
+    "sector": "dietary_supplements",
+    "case_numbers": [
+      "127-26.4/116-26"
+    ],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "ТОВ «ВАЛАРТІН ФАРМА»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": "Закон України «Про захист від недобросовісної конкуренції»",
+      "article": "15-1",
+      "point": null,
+      "text": "поширення інформації, що вводить в оману"
+    },
+    "outcome": "violation_found",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "АМКУ розгляне справу щодо ТОВ «ВАЛАРТІН ФАРМА» за поширення інформації, що вводить в оману стосовно дієтичної добавки «ГЕПАРИЗИН».",
+    "short_description": "",
+    "source_excerpt": "28. Про результати розгляду справи № 127-26.4/116-26 про порушення ТОВ «ВАЛАРТІН ФАРМА» законодавства про захист від недобросовісної конкуренції, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції» у вигляді поширення невизначеному колу осіб інформації, що вводить в оману щодо дієтичної добавки під позначенням «ГЕПАРИЗИН».",
+    "confidence": "high",
+    "page_text_sha256": "6685cd56f61ce3d45862e6da036c53366136e28abda3135c398e132533ee010f",
+    "analyzed_at": "2026-12-14T20:45:51.159Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-14T20:45:51.159Z"
+    }
+  },
+  {
+    "event_key": "case_procedural_update|case|126-26.13/135-25",
+    "event_type": "case_procedural_update",
+    "period_mode": "weekly",
+    "period_from": "2026-12-07",
+    "period_to": "2026-12-13",
+    "publication_date": "2026-12-09",
+    "publication_datetime": "2026-12-09 16:53:00",
+    "timeline_day": "09.12.2026",
+    "title": "До уваги: ТОВ «АСТОРІЯ-ФАРМ», ТОВ «ПОДОРОЖНИК ЗАКАРПАТТЯ», ТОВ «АПТЕЧНЕ ОБ’ЄДНАННЯ БІОКОН», ТОВ «ПЕРША ФАРМАЦІЯ ХАРКІВЩИНИ», ТОВ «ЛЬВІВСЬКА ФАРМАЦЕВТИЧНА КОМПАНІЯ БРЮС1», ОВ «ЛЬВІВСЬКА ФАРМАЦЕВТИЧНА КОМПАНІЯ БРЮС2», ТОВ «ПОДОРОЖНИК ЧЕРНІВЦІ»",
+    "timeline_title": "До уваги: ТОВ «АСТОРІЯ-ФАРМ», ТОВ «ПОДОРОЖНИК ЗАКАРПАТТЯ», ТОВ «АПТЕЧНЕ ОБ’ЄДНАННЯ БІОКОН», ТОВ «ПЕРША ФАРМАЦІЯ ХАРКІВЩИНИ», ТОВ «ЛЬВІВСЬКА ФАРМАЦЕВТИЧНА КОМПАНІЯ БРЮС1», ОВ «ЛЬВІВСЬКА ФАРМАЦЕВТИЧНА КОМПАНІЯ БРЮС2», ТОВ «ПОДОРОЖНИК ЧЕРНІВЦІ»",
+    "url": "https://amcu.gov.ua/news/do-uvahy-tov-astoriia-farm-tov-podorozhnyk-zakarpattia-tov-aptechne-obiednannia-biokon-tov-persha-farmatsiia-kharkivshchyny-tov-lvivska-farmatsevtychna-kompaniia-",
+    "source": "posts",
+    "source_tags": [
+      "розгляд справ"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": false,
+      "recommendation_issued": false,
+      "procedural_update": true
+    },
+    "sector": "pharmacy_retail",
+    "case_numbers": [
+      "126-26.13/135-25"
+    ],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "ТОВ «АСТОРІЯ-ФАРМ»",
+      "ТОВ «ПОДОРОЖНИК ЗАКАРПАТТЯ»",
+      "ТОВ «АПТЕЧНЕ ОБ’ЄДНАННЯ БІОКОН»",
+      "ТОВ «ПЕРША ФАРМАЦІЯ ХАРКІВЩИНИ»",
+      "ТОВ «ЛЬВІВСЬКА ФАРМАЦЕВТИЧНА КОМПАНІЯ БРЮС1»",
+      "ТОВ «ЛЬВІВСЬКА ФАРМАЦЕВТИЧНА КОМПАНІЯ БРЮС2»",
+      "ТОВ «ПОДОРОЖНИК ЧЕРНІВЦІ»",
+      "аптечна група (мережа) «Здорова Родина»",
+      "аптечна група (мережа) «D.S»",
+      "ТОВ «ФАРМА-СІТІ»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": null,
+      "article": null,
+      "point": null,
+      "text": "Не зазначено в повідомленні"
+    },
+    "outcome": "procedural",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "Антимонопольний комітет України залучив низку аптечних мереж як співвідповідачів у справі № 126-26.13/135-25.",
+    "short_description": "До участі у справі залучено аптечні групи «Здорова Родина», «D.S» та ТОВ «ФАРМА-СІТІ» (мережа «Фармастор»), а також повідомлено про це низку інших аптечних компаній.",
+    "source_excerpt": "було повідомлено, що згідно з розпорядженням заступника Голови Антимонопольного комітету України – державного уповноваженого від 02.10.2026 № 09/291-р залучено до участі у справі № 126-26.13/135-25 як співвідповідачів аптечну групу (мережу) «Здорова Родина»",
+    "confidence": "high",
+    "page_text_sha256": "9d9cfb5218d18824f23622a67bdb90ea0497f3d2d23a68356c79831667b424c2",
+    "analyzed_at": "2026-12-14T20:45:55.596Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-14T20:45:55.596Z"
+    }
+  },
+  {
+    "event_key": "case_procedural_update|url|https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-632-01-99-2026-ta-rozghliad-zaznachenoi-spravy-na-zasidanni|0",
+    "event_type": "case_procedural_update",
+    "period_mode": "weekly",
+    "period_from": "2026-12-07",
+    "period_to": "2026-12-13",
+    "publication_date": "2026-12-08",
+    "publication_datetime": "2026-12-08 18:05:00",
+    "timeline_day": "08.12.2026",
+    "title": "Інформація про попередні висновки у справі про порушення законодавства про захист економічної конкуренції № 63/2-01-99-2026 та розгляд зазначеної справи на засіданні Тимчасової адміністративної колегії Антимонопольного комітету України",
+    "timeline_title": "Інформація про попередні висновки у справі про порушення законодавства про захист економічної конкуренції № 63/2-01-99-2026 та розгляд зазначеної справи на засіданні Тимчасової адміністративної колегії Антимонопольного комітету України",
+    "url": "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-632-01-99-2026-ta-rozghliad-zaznachenoi-spravy-na-zasidanni",
+    "source": "posts",
+    "source_tags": [
+      "інформація про попередні висновки у справі"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": false,
+      "recommendation_issued": false,
+      "procedural_update": true
+    },
+    "sector": "medical_devices",
+    "case_numbers": [],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "ТОВ «ЦЕНТР ФАРМ»",
+      "ТОВ «ПАРТНЕРИ МЕД»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": "Закон України «Про захист економічної конкуренції»",
+      "article": "6, 50",
+      "point": "п. 4 ч. 2 ст. 6, п. 1 ст. 50",
+      "text": "Антиконкурентні узгоджені дії, які стосуються спотворення результатів торгів"
+    },
+    "outcome": "procedural",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "АМКУ оприлюднив попередні висновки у справі щодо спотворення результатів торгів на закупівлю медичних матеріалів та виробів медичного призначення компаніями ТОВ «ЦЕНТР ФАРМ» та ТОВ «ПАРТНЕРИ МЕД».",
+    "short_description": "Попередні висновки стосуються закупівель медичних матеріалів (ідентифікатор UA-2025-07-22-012023-a) та реабілітаційного обладнання (ідентифікатор UA-2025-08-21007902-a).",
+    "source_excerpt": "Визнати, що товариство з обмеженою відповідальністю «ЦЕНТР ФАРМ» (« інформація, доступ до якої обмежено ») та товариство з обмеженою відповідальністю «ПАРТНЕРИ МЕД» (« інформація, доступ до якої обмежено »), узгодивши свою поведінку під час підготовки та участі в процедурі закупівлі вчинили порушення, передбачене пунктом 1 статті 50 та пунктом 4 частини другої статті 6 Закону України «Про захист економічної конкуренції», у вигляді антиконкурентних узгоджених дій, які стосуються спотворення результатів торгів на закупівлю: «За кодом класифікатору ДК 021:2015 - 33140000-3 – Медичні матеріали. Вироби медичного призначення»",
+    "confidence": "high",
+    "page_text_sha256": "552c4c47c7a48ea76bd3a801cbe77a69774e9723abbdb7acc6a0ec3e476252af",
+    "analyzed_at": "2026-12-14T20:45:59.712Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-14T20:45:59.712Z"
+    }
+  },
+  {
     "event_key": "case_started|case|126-26.13/135-25",
     "event_type": "case_started",
     "period_mode": "weekly",

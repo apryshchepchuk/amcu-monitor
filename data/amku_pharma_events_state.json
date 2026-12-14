@@ -59,6 +59,12 @@
       "relevant_count": 12,
       "timeline_items": 22,
       "pharma_candidates": 5
+    },
+    "weekly:2026-12-07:2026-12-13": {
+      "sent_at": "2026-12-14T20:46:09.334Z",
+      "relevant_count": 5,
+      "timeline_items": 18,
+      "pharma_candidates": 5
     }
   },
   "seen_urls": {
@@ -1153,24 +1159,132 @@
       "url": "https://amcu.gov.ua/napryami/vycherpnyi-perelik-sprav-iaki-z-01012024-perebuvaiut-na-rozghliadi-v-amku/spravy-2026-roku/lystopad-2026/rozpochato-rozghliad-spravy-145-2613218-26",
       "first_seen_at": "2026-12-07T12:56:04.305Z",
       "last_seen_at": "2026-12-07T18:59:48.378Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-shchodo-poperednikh-vysnovkiv-u-spravi-127-264120-25-pro-porushennia-zakonodavstva-pro-zakhyst-vid-nedobrosovisnoi-konkurentsii-ta-rozghliad-zaznachenoi-spravy-na-zasidanni": {
+      "title": "Інформація щодо попередніх висновків у справі № 127-26.4/120-25 про порушення законодавства про захист від недобросовісної конкуренції та розгляд зазначеної справи на засіданні Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-shchodo-poperednikh-vysnovkiv-u-spravi-127-264120-25-pro-porushennia-zakonodavstva-pro-zakhyst-vid-nedobrosovisnoi-konkurentsii-ta-rozghliad-zaznachenoi-spravy-na-zasidanni",
+      "first_seen_at": "2026-12-14T20:45:40.288Z",
+      "last_seen_at": "2026-12-14T20:45:40.288Z"
+    },
+    "https://amcu.gov.ua/news/do-uvahy-tovarystva-z-obmezhenoiu-vidpovidalnistiu-van-stroi": {
+      "title": "До уваги товариства з обмеженою відповідальністю «ВАН СТРОЙ»",
+      "url": "https://amcu.gov.ua/news/do-uvahy-tovarystva-z-obmezhenoiu-vidpovidalnistiu-van-stroi",
+      "first_seen_at": "2026-12-14T20:45:44.485Z",
+      "last_seen_at": "2026-12-14T20:45:44.485Z"
+    },
+    "https://amcu.gov.ua/news/amku-nadav-rekomendatsii-u-sferi-rynkiv-kapitalu-ta-orhanizovanykh-tovarnykh-rynkiv": {
+      "title": "АМКУ надав рекомендації у сфері ринків капіталу та організованих товарних ринків",
+      "url": "https://amcu.gov.ua/news/amku-nadav-rekomendatsii-u-sferi-rynkiv-kapitalu-ta-orhanizovanykh-tovarnykh-rynkiv",
+      "first_seen_at": "2026-12-14T20:45:45.333Z",
+      "last_seen_at": "2026-12-14T20:45:45.333Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-rishennia-amku-10122026": {
+      "title": "Інформація про рішення АМКУ 10.12.2026",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-rishennia-amku-10122026",
+      "first_seen_at": "2026-12-14T20:45:46.279Z",
+      "last_seen_at": "2026-12-14T20:45:46.279Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-rozporiadzhennia-derzhavnoho-upovnovazhenoho-shchodo-pochatku-rozghliadu-spravy-pro-kontsentratsiiu-07122026": {
+      "title": "Інформація про розпорядження державного уповноваженого щодо початку розгляду справи про концентрацію 07.12.2026",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-rozporiadzhennia-derzhavnoho-upovnovazhenoho-shchodo-pochatku-rozghliadu-spravy-pro-kontsentratsiiu-07122026",
+      "first_seen_at": "2026-12-14T20:45:48.470Z",
+      "last_seen_at": "2026-12-14T20:45:48.470Z"
+    },
+    "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-10122026": {
+      "title": "Проєкт порядку денного засідання АМКУ 10.12.2026",
+      "url": "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-10122026",
+      "first_seen_at": "2026-12-14T20:45:49.573Z",
+      "last_seen_at": "2026-12-14T20:45:49.573Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-rozghliad-spravy-145-2613199-26-ta-na-zasidanni-antymonopolnoho-komitetu-ukrainy": {
+      "title": "Інформація про розгляд справи №145-26.13/199-26 та на засіданні Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-rozghliad-spravy-145-2613199-26-ta-na-zasidanni-antymonopolnoho-komitetu-ukrainy",
+      "first_seen_at": "2026-12-14T20:45:52.178Z",
+      "last_seen_at": "2026-12-14T20:45:52.178Z"
+    },
+    "https://amcu.gov.ua/news/do-uvahy-tov-astoriia-farm-tov-podorozhnyk-zakarpattia-tov-aptechne-obiednannia-biokon-tov-persha-farmatsiia-kharkivshchyny-tov-lvivska-farmatsevtychna-kompaniia-": {
+      "title": "До уваги: ТОВ «АСТОРІЯ-ФАРМ», ТОВ «ПОДОРОЖНИК ЗАКАРПАТТЯ», ТОВ «АПТЕЧНЕ ОБ’ЄДНАННЯ БІОКОН», ТОВ «ПЕРША ФАРМАЦІЯ ХАРКІВЩИНИ», ТОВ «ЛЬВІВСЬКА ФАРМАЦЕВТИЧНА КОМПАНІЯ БРЮС1», ОВ «ЛЬВІВСЬКА ФАРМАЦЕВТИЧНА КОМПАНІЯ БРЮС2», ТОВ «ПОДОРОЖНИК ЧЕРНІВЦІ»",
+      "url": "https://amcu.gov.ua/news/do-uvahy-tov-astoriia-farm-tov-podorozhnyk-zakarpattia-tov-aptechne-obiednannia-biokon-tov-persha-farmatsiia-kharkivshchyny-tov-lvivska-farmatsevtychna-kompaniia-",
+      "first_seen_at": "2026-12-14T20:45:53.336Z",
+      "last_seen_at": "2026-12-14T20:45:53.336Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-635-01-23-2026-ta-rozghliad-zaznachenoi-spravy": {
+      "title": "Інформація про попередні висновки у справі про порушення законодавства про захист економічної конкуренції № 63/5-01-23-2026 та розгляд зазначеної справи на засіданні Тимчасової адміністративної колегії Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-635-01-23-2026-ta-rozghliad-zaznachenoi-spravy",
+      "first_seen_at": "2026-12-14T20:45:56.558Z",
+      "last_seen_at": "2026-12-14T20:45:56.558Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-632-01-99-2026-ta-rozghliad-zaznachenoi-spravy-na-zasidanni": {
+      "title": "Інформація про попередні висновки у справі про порушення законодавства про захист економічної конкуренції № 63/2-01-99-2026 та розгляд зазначеної справи на засіданні Тимчасової адміністративної колегії Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-632-01-99-2026-ta-rozghliad-zaznachenoi-spravy-na-zasidanni",
+      "first_seen_at": "2026-12-14T20:45:57.623Z",
+      "last_seen_at": "2026-12-14T20:45:57.623Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-636-01-44-2026-ta-rozghliad-zaznachenoi-spravy-na": {
+      "title": "Інформація про попередні висновки у справі про порушення законодавства про захист економічної конкуренції № 63/6-01-44-2026 та розгляд зазначеної справи на засіданні Тимчасової адміністративної колегії Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-636-01-44-2026-ta-rozghliad-zaznachenoi-spravy-na",
+      "first_seen_at": "2026-12-14T20:46:01.009Z",
+      "last_seen_at": "2026-12-14T20:46:01.009Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-rozghliad-spravy-632-01-97-2025-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-na-zasidanni-tymchasovoi-administratyvnoi-kolehii": {
+      "title": "Інформація про розгляд справи № 63/2-01-97-2025 про порушення законодавства про захист економічної конкуренції  на засіданні Тимчасової адміністративної колегії Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-rozghliad-spravy-632-01-97-2025-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-na-zasidanni-tymchasovoi-administratyvnoi-kolehii",
+      "first_seen_at": "2026-12-14T20:46:02.112Z",
+      "last_seen_at": "2026-12-14T20:46:02.112Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-rozghliad-spravy-636-01-118-2025-na-zasidanni-tymchasovoi-administratyvnoi-kolehii-antymonopolnoho-komitetu-ukrainy": {
+      "title": "Інформація про розгляд справи № 63/6-01-118-2025 на засіданні Тимчасової адміністративної колегії Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-rozghliad-spravy-636-01-118-2025-na-zasidanni-tymchasovoi-administratyvnoi-kolehii-antymonopolnoho-komitetu-ukrainy",
+      "first_seen_at": "2026-12-14T20:46:03.344Z",
+      "last_seen_at": "2026-12-14T20:46:03.344Z"
+    },
+    "https://amcu.gov.ua/news/do-uvahy-tovarystva-z-obmezhenoiu-vidpovidalnistiu-ed-temp": {
+      "title": "До уваги ТОВАРИСТВА З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ЕД ТЕМП»",
+      "url": "https://amcu.gov.ua/news/do-uvahy-tovarystva-z-obmezhenoiu-vidpovidalnistiu-ed-temp",
+      "first_seen_at": "2026-12-14T20:46:04.320Z",
+      "last_seen_at": "2026-12-14T20:46:04.320Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-rishennia-tak-amku-08122026": {
+      "title": "Інформація про рішення ТАК АМКУ 08.12.2026",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-rishennia-tak-amku-08122026",
+      "first_seen_at": "2026-12-14T20:46:05.455Z",
+      "last_seen_at": "2026-12-14T20:46:05.455Z"
+    },
+    "https://amcu.gov.ua/news/na-225-mln-hrn-tak-amku-oshtrafuvala-subiektiv-hospodariuvannia-za-antykonkurentni-uzghodzheni-dii": {
+      "title": "На 22,5 млн грн ТАК АМКУ оштрафувала суб’єктів господарювання за антиконкурентні узгоджені дії",
+      "url": "https://amcu.gov.ua/news/na-225-mln-hrn-tak-amku-oshtrafuvala-subiektiv-hospodariuvannia-za-antykonkurentni-uzghodzheni-dii",
+      "first_seen_at": "2026-12-14T20:46:06.391Z",
+      "last_seen_at": "2026-12-14T20:46:06.391Z"
+    },
+    "https://amcu.gov.ua/news/proiekty-poriadkiv-dennykh-zasidan-tak-amku-08122026": {
+      "title": "Проєкт порядку денного засідання ТАК АМКУ 08.12.2026",
+      "url": "https://amcu.gov.ua/news/proiekty-poriadkiv-dennykh-zasidan-tak-amku-08122026",
+      "first_seen_at": "2026-12-14T20:46:07.213Z",
+      "last_seen_at": "2026-12-14T20:46:07.213Z"
+    },
+    "https://amcu.gov.ua/news/do-uvahy-tovarystva-z-obmezhenoiu-vidpovidalnistiu-ekomaska-i-tovarystva-z-obmezhenoiu-vidpovidalnistiu-promoflai-pro-pochatok-rozghliadu-spravy-za-oznakamy-": {
+      "title": "До уваги товариства з обмеженою відповідальністю «ЕКОМАСКА» і товариства з обмеженою відповідальністю «ПРОМОФЛАЙ» про початок розгляду справи за ознаками порушення законодавства про захист економічної конкуренції",
+      "url": "https://amcu.gov.ua/news/do-uvahy-tovarystva-z-obmezhenoiu-vidpovidalnistiu-ekomaska-i-tovarystva-z-obmezhenoiu-vidpovidalnistiu-promoflai-pro-pochatok-rozghliadu-spravy-za-oznakamy-",
+      "first_seen_at": "2026-12-14T20:46:07.964Z",
+      "last_seen_at": "2026-12-14T20:46:07.964Z"
     }
   },
   "last_run": {
-    "at": "2026-12-07T18:59:49.702Z",
+    "at": "2026-12-14T20:46:09.334Z",
     "period": {
       "mode": "weekly",
-      "from": "2026-11-30",
-      "to": "2026-12-06",
-      "label": "2026-11-30 — 2026-12-06"
+      "from": "2026-12-07",
+      "to": "2026-12-13",
+      "label": "2026-12-07 — 2026-12-13"
     },
-    "digest_key": "weekly:2026-11-30:2026-12-06",
-    "timeline_items": 22,
+    "digest_key": "weekly:2026-12-07:2026-12-13",
+    "timeline_items": 18,
     "pharma_candidates": 5,
     "html_candidates": 5,
     "pdf_fallback_checked": 0,
     "pdf_fallback_candidates": 0,
     "pdf_fallback_critical_errors": 0,
-    "relevant_events": 12,
+    "relevant_events": 5,
     "gemini_calls": 5,
     "email_sent": true,
     "technically_complete": true,
