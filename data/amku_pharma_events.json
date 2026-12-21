@@ -1,19 +1,234 @@
 [
   {
+    "event_key": "case_procedural_update|case|127-26.4/140-26",
+    "event_type": "case_procedural_update",
+    "period_mode": "weekly",
+    "period_from": "2026-12-14",
+    "period_to": "2026-12-20",
+    "publication_date": "2026-12-18",
+    "publication_datetime": "2026-12-18 16:38:00",
+    "timeline_day": "18.12.2026",
+    "title": "До уваги ТОВ «Мові Хелс»",
+    "timeline_title": "До уваги ТОВ «Мові Хелс»",
+    "url": "https://amcu.gov.ua/news/do-uvahy-tov-movi-khels",
+    "source": "posts",
+    "source_tags": [
+      "розгляд справ"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": false,
+      "recommendation_issued": false,
+      "procedural_update": true
+    },
+    "sector": "dietary_supplements",
+    "case_numbers": [
+      "127-26.4/140-26"
+    ],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "ТОВ «Мові Хелс»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": "Закон України «Про захист від недобросовісної конкуренції»",
+      "article": "15-1",
+      "point": null,
+      "text": "поширення інформації, що вводить в оману"
+    },
+    "outcome": "procedural",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "АМКУ оприлюднив попередні висновки у справі проти ТОВ «Мові Хелс» щодо поширення інформації, що вводить в оману на упаковках дієтичної добавки «Остеоцитрат Макс».",
+    "short_description": "Комітет розглядає неправдиві твердження про лікувальні властивості дієтичної добавки, зокрема щодо зрощення кісток при переломах та лікування остеопорозу.",
+    "source_excerpt": "За результатами розгляду справи № 127-26.4/140-26 про порушення товариством з обмеженою відповідальністю «Мові Хелс» законодавства про захист від недобросовісної конкуренції, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції», у вигляді поширення інформації, що вводить в оману, складено подання з попередніми висновками",
+    "confidence": "high",
+    "page_text_sha256": "a5d6453d9b20ccf4aaaac601ba6a4e8fc52fbf5a936cafc5c7df6ecae8a5f059",
+    "analyzed_at": "2026-12-21T09:36:59.077Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-21T09:36:59.077Z"
+    }
+  },
+  {
+    "event_key": "recommendation_issued|url|https://amcu.gov.ua/news/amku-naholoshuie-na-rozvytku-konkurentsii-pid-chas-realizatsii-prohramy-medychnykh-harantii-u-2027-rotsi|0",
+    "event_type": "recommendation_issued",
+    "period_mode": "weekly",
+    "period_from": "2026-12-14",
+    "period_to": "2026-12-20",
+    "publication_date": "2026-12-18",
+    "publication_datetime": "2026-12-18 13:10:00",
+    "timeline_day": "18.12.2026",
+    "title": "АМКУ наголошує на розвитку конкуренції під час реалізації Програми медичних гарантій у 2027 році",
+    "timeline_title": "АМКУ наголошує на розвитку конкуренції під час реалізації Програми медичних гарантій у 2027 році",
+    "url": "https://amcu.gov.ua/news/amku-naholoshuie-na-rozvytku-konkurentsii-pid-chas-realizatsii-prohramy-medychnykh-harantii-u-2027-rotsi",
+    "source": "posts",
+    "source_tags": [
+      "новини"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": false,
+      "recommendation_issued": true,
+      "procedural_update": false
+    },
+    "sector": "medicines",
+    "case_numbers": [],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [],
+    "recommendation_addressees": [
+      "Міністерство охорони здоров’я України"
+    ],
+    "qualification": {
+      "law": null,
+      "article": null,
+      "point": null,
+      "text": "Не зазначено в повідомленні"
+    },
+    "outcome": "recommendation",
+    "fine_imposed": false,
+    "fine_amount_uah": null,
+    "headline": "Антимонопольний комітет надав рекомендації МОЗ щодо забезпечення недискримінаційних умов укладення договорів із НСЗУ в межах Програми медичних гарантій на 2027 рік.",
+    "short_description": "АМКУ виявив, що вимога наявності договору за попередній рік обмежує доступ нових надавачів медичних послуг, зокрема приватних закладів, до участі у програмі.",
+    "source_excerpt": "17 грудня 2026 року Антимонопольний комітет надав рекомендації Міністерству охорони здоров’я України під час розроблення та доопрацювання нормативно-правових актів щодо реалізації програми медичних гарантій вжити заходів щодо забезпечення недискримінаційних умов укладення договорів із Національною службою здоров’я України.",
+    "confidence": "high",
+    "page_text_sha256": "58311e4cc0372ccc37be6ad0acb5ee48bf3238ecac338a9b3a81856e5c0fbe2a",
+    "analyzed_at": "2026-12-21T09:37:03.975Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-21T09:37:03.975Z"
+    }
+  },
+  {
+    "event_key": "case_decided|url|https://amcu.gov.ua/news/zakhody-kontroliu-na-rynku-diietychnykh-dobavok-amku-oshtrafuvav-tovarystvo-za-nedobrosovisnu-konkurentsiiu|0",
+    "event_type": "case_decided",
+    "period_mode": "weekly",
+    "period_from": "2026-12-14",
+    "period_to": "2026-12-20",
+    "publication_date": "2026-12-18",
+    "publication_datetime": "2026-12-18 11:06:00",
+    "timeline_day": "18.12.2026",
+    "title": "Заходи контролю на ринку дієтичних добавок: АМКУ оштрафував товариство за недобросовісну конкуренцію",
+    "timeline_title": "Заходи контролю на ринку дієтичних добавок: АМКУ оштрафував товариство за недобросовісну конкуренцію",
+    "url": "https://amcu.gov.ua/news/zakhody-kontroliu-na-rynku-diietychnykh-dobavok-amku-oshtrafuvav-tovarystvo-za-nedobrosovisnu-konkurentsiiu",
+    "source": "posts",
+    "source_tags": [
+      "новини"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": true,
+      "recommendation_issued": false,
+      "procedural_update": false
+    },
+    "sector": "dietary_supplements",
+    "case_numbers": [],
+    "decision_number": null,
+    "decision_date": "2026-12-17",
+    "subjects": [
+      "ТОВ «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": "Закон України «Про захист від недобросовісної конкуренції»",
+      "article": "15-1",
+      "point": null,
+      "text": "поширення інформації, що вводить в оману"
+    },
+    "outcome": "violation_found",
+    "fine_imposed": true,
+    "fine_amount_uah": 1886936,
+    "headline": "Антимонопольний комітет України оштрафував ТОВ «УА «ПРО-ФАРМА» на 1 886 936 грн за поширення неправдивої інформації про властивості дієтичної добавки «Флавія».",
+    "short_description": "Компанія позиціонувала дієтичну добавку як засіб із лікувальними та профілактичними властивостями, зокрема протизапальною та антимікробною дією, що вводить споживачів в оману щодо характеристик продукту.",
+    "source_excerpt": "17 грудня 2026 року Антимонопольний комітет України ухвалив рішення, яким визнав дії ТОВ «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА» порушенням законодавства про захист від недобросовісної конкуренції. Товариство поширювало інформацію, що вводить в оману, стосовно властивостей дієтичної добавки «Флавія».",
+    "confidence": "high",
+    "page_text_sha256": "f9059c0ce3b8c450208b64deff9332dadcb710a0354596308fdcedb8cd69c4a5",
+    "analyzed_at": "2026-12-21T09:37:08.283Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-21T09:37:08.283Z"
+    }
+  },
+  {
+    "event_key": "case_decided|url|https://amcu.gov.ua/news/informatsiia-pro-rishennia-amku-17122026|0",
+    "event_type": "case_decided",
+    "period_mode": "weekly",
+    "period_from": "2026-12-14",
+    "period_to": "2026-12-20",
+    "publication_date": "2026-12-17",
+    "publication_datetime": "2026-12-17 18:31:00",
+    "timeline_day": "17.12.2026",
+    "title": "Інформація про рішення АМКУ 17.12.2026",
+    "timeline_title": "Інформація про рішення АМКУ 17.12.2026",
+    "url": "https://amcu.gov.ua/news/informatsiia-pro-rishennia-amku-17122026",
+    "source": "posts",
+    "source_tags": [
+      "рішення та розпорядження АМКУ"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": true,
+      "recommendation_issued": false,
+      "procedural_update": false
+    },
+    "sector": "dietary_supplements",
+    "case_numbers": [],
+    "decision_number": null,
+    "decision_date": null,
+    "subjects": [
+      "ТОВ «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": "Закон України «Про захист від недобросовісної конкуренції»",
+      "article": "15-1",
+      "point": null,
+      "text": "поширення інформації, що вводить в оману"
+    },
+    "outcome": "violation_found",
+    "fine_imposed": true,
+    "fine_amount_uah": 1886936,
+    "headline": "АМКУ оштрафував ТОВ «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА» на 1 886 936 грн за поширення неправдивих відомостей про дієтичну добавку «Флавія®».",
+    "short_description": "Порушення полягало у повідомленні неправдивих відомостей на наліпці, упаковці, листку-вкладиші та вебсайті, що могло вплинути на наміри споживачів придбати продукт.",
+    "source_excerpt": "Оштрафовано ТОВ «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА» на 1 886 936 грн за вчинення порушення законодавства про захист від недобросовісної конкуренції, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції», у вигляді поширення інформації, що вводить в оману, шляхом повідомлення невизначеному колу споживачів на наліпці на баночці, упаковці, листку-вкладиші в упаковці дієтичної добавки під позначенням «Флавія®» («FLAVIA®») та вебсайті https://pro-pharma.ua/ неправдивих відомостей, що може вплинути на наміри споживачів придбати її.",
+    "confidence": "high",
+    "page_text_sha256": "5b516df999c2ed0fccf1f6352d82314e8c6142d79cb197a83111a6c093890bd0",
+    "analyzed_at": "2026-12-21T09:37:15.587Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-21T09:37:15.587Z"
+    }
+  },
+  {
     "event_key": "case_procedural_update|case|127-26.4/120-25",
     "event_type": "case_procedural_update",
     "period_mode": "weekly",
-    "period_from": "2026-12-07",
-    "period_to": "2026-12-13",
-    "publication_date": "2026-12-11",
-    "publication_datetime": "2026-12-11 18:10:00",
-    "timeline_day": "11.12.2026",
-    "title": "Інформація щодо попередніх висновків у справі № 127-26.4/120-25 про порушення законодавства про захист від недобросовісної конкуренції та розгляд зазначеної справи на засіданні Антимонопольного комітету України",
-    "timeline_title": "Інформація щодо попередніх висновків у справі № 127-26.4/120-25 про порушення законодавства про захист від недобросовісної конкуренції та розгляд зазначеної справи на засіданні Антимонопольного комітету України",
-    "url": "https://amcu.gov.ua/news/informatsiia-shchodo-poperednikh-vysnovkiv-u-spravi-127-264120-25-pro-porushennia-zakonodavstva-pro-zakhyst-vid-nedobrosovisnoi-konkurentsii-ta-rozghliad-zaznachenoi-spravy-na-zasidanni",
+    "period_from": "2026-12-14",
+    "period_to": "2026-12-20",
+    "publication_date": "2026-12-17",
+    "publication_datetime": "2026-12-17 10:10:00",
+    "timeline_day": "17.12.2026",
+    "title": "Проєкт порядку денного засідання АМКУ 17.12.2026",
+    "timeline_title": "Проєкт порядку денного засідання АМКУ 17.12.2026",
+    "url": "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-17122026",
     "source": "posts",
     "source_tags": [
-      "інформація про попередні висновки у справі"
+      "порядок денний",
+      "рішення та розпорядження АМКУ"
     ],
     "discovery_source": "html",
     "source_document_url": null,
@@ -39,19 +254,73 @@
       "point": null,
       "text": "поширення інформації, що вводить в оману"
     },
-    "outcome": "procedural",
+    "outcome": "violation_found",
     "fine_imposed": false,
     "fine_amount_uah": null,
-    "headline": "Антимонопольний комітет України оприлюднив попередні висновки у справі щодо поширення ТОВ «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА» інформації, що вводить в оману, стосовно дієтичної добавки «Флавія®».",
-    "short_description": "АМКУ вбачає ознаки порушення у розміщенні на упаковці та вебсайті неправдивих відомостей про лікувальні властивості дієтичної добавки, зокрема щодо її здатності позбавляти від конкрементів у нирках та сечовидільних шляхах.",
-    "source_excerpt": "За результатами розслідування справи № 127-26.4/120-25 про порушення товариством з обмеженою відповідальністю «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА» ... порушення, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції», у вигляді поширення інформації, що вводить в оману, складено подання з попередніми висновками",
+    "headline": "АМКУ розглянув справу щодо поширення ТОВ «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА» інформації, що вводить в оману споживачів дієтичної добавки «Флавія®».",
+    "short_description": "Порушення полягало у повідомленні неправдивих відомостей на упаковці, листку-вкладиші та вебсайті, що могло вплинути на наміри споживачів придбати продукт.",
+    "source_excerpt": "16. Про результати розгляду справи № 127-26.4/120-25 про порушення ТОВ «УНІВЕРСАЛЬНЕ АГЕНТСТВО «ПРО-ФАРМА» законодавства про захист від недобросовісної конкуренції, передбаченого статтею 15-1 Закону України «Про захист від недобросовісної конкуренції», у вигляді поширення інформації, що вводить в оману, шляхом повідомлення невизначеному колу споживачів на наліпці на баночці, упаковці, листку-вкладиші в упаковці дієтичної добавки під позначенням «Флавія®» («FLAVIA®») та вебсайті https://pro-pharma.ua/ неправдивих відомостей, що може вплинути на наміри споживачів придбати її.",
     "confidence": "high",
-    "page_text_sha256": "b28a93d716f1e9d7d60e74d83709fe7091c49feb4b15a8f98fa56cfdad7179d2",
-    "analyzed_at": "2026-12-14T20:45:43.314Z",
+    "page_text_sha256": "d6bec3a9e6a123fc869145c391da6df60136bb935443ab1b1115f8227dcb6c47",
+    "analyzed_at": "2026-12-21T09:37:22.286Z",
     "analysis": {
       "model": "gemini-3.1-flash-lite",
       "skipped": false,
-      "analyzed_at": "2026-12-14T20:45:43.314Z"
+      "analyzed_at": "2026-12-21T09:37:22.286Z"
+    }
+  },
+  {
+    "event_key": "case_decided|url|https://amcu.gov.ua/news/tak-amku-oshtrafuvala-11-subiektiv-hospodariuvannia-za-zmovy-u-torhakh-ta-auktsionakh|0",
+    "event_type": "case_decided",
+    "period_mode": "weekly",
+    "period_from": "2026-12-14",
+    "period_to": "2026-12-20",
+    "publication_date": "2026-12-15",
+    "publication_datetime": "2026-12-15 17:28:00",
+    "timeline_day": "15.12.2026",
+    "title": "ТАК АМКУ оштрафувала 11 суб’єктів господарювання за змови у торгах та аукціонах",
+    "timeline_title": "ТАК АМКУ оштрафувала 11 суб’єктів господарювання за змови у торгах та аукціонах",
+    "url": "https://amcu.gov.ua/news/tak-amku-oshtrafuvala-11-subiektiv-hospodariuvannia-za-zmovy-u-torhakh-ta-auktsionakh",
+    "source": "posts",
+    "source_tags": [
+      "новини"
+    ],
+    "discovery_source": "html",
+    "source_document_url": null,
+    "facts": {
+      "case_started": false,
+      "decision_adopted": true,
+      "recommendation_issued": false,
+      "procedural_update": false
+    },
+    "sector": "medical_devices",
+    "case_numbers": [],
+    "decision_number": null,
+    "decision_date": "2026-12-15",
+    "subjects": [
+      "ТОВ «ЦЕНТР ФАРМ»",
+      "ТОВ «ПАРТНЕРИ МЕД»"
+    ],
+    "recommendation_addressees": [],
+    "qualification": {
+      "law": "Закон України «Про захист економічної конкуренції»",
+      "article": "6",
+      "point": "п. 4 ч. 2",
+      "text": "антиконкурентні узгоджені дії, які стосуються спотворення результатів торгів"
+    },
+    "outcome": "violation_found",
+    "fine_imposed": true,
+    "fine_amount_uah": 8877925,
+    "headline": "АМКУ оштрафував ТОВ «ЦЕНТР ФАРМ» та ТОВ «ПАРТНЕРИ МЕД» на 8 877 925 грн за змову під час закупівель медичних виробів.",
+    "short_description": "Змова стосувалася процедур закупівель виробів медичного призначення та реабілітаційного обладнання, проведених КНП «Міська клінічна лікарня № 10» Одеської міськради та КНП «Центр первинної медичної і консультативно-діагностичної допомоги Івано-Франківської міської ради».",
+    "source_excerpt": "Іншим рішенням ТАК АМКУ визнала, що ТОВ «ЦЕНТР ФАРМ» та ТОВ «ПАРТНЕРИ МЕД» вчинили антиконкурентні узгоджені дії (змову) під час участі у двох процедурах закупівель виробів медичного призначення та реабілітаційного обладнання.",
+    "confidence": "high",
+    "page_text_sha256": "b89952485e946bef424526b02a372e5eb0ed53946f04d8b1c4bcfd91495d450b",
+    "analyzed_at": "2026-12-21T09:37:28.044Z",
+    "analysis": {
+      "model": "gemini-3.1-flash-lite",
+      "skipped": false,
+      "analyzed_at": "2026-12-21T09:37:28.044Z"
     }
   },
   {

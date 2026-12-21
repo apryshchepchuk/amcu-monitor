@@ -65,6 +65,12 @@
       "relevant_count": 5,
       "timeline_items": 18,
       "pharma_candidates": 5
+    },
+    "weekly:2026-12-14:2026-12-20": {
+      "sent_at": "2026-12-21T09:37:33.880Z",
+      "relevant_count": 6,
+      "timeline_items": 22,
+      "pharma_candidates": 6
     }
   },
   "seen_urls": {
@@ -1267,25 +1273,157 @@
       "url": "https://amcu.gov.ua/news/do-uvahy-tovarystva-z-obmezhenoiu-vidpovidalnistiu-ekomaska-i-tovarystva-z-obmezhenoiu-vidpovidalnistiu-promoflai-pro-pochatok-rozghliadu-spravy-za-oznakamy-",
       "first_seen_at": "2026-12-14T20:46:07.964Z",
       "last_seen_at": "2026-12-14T20:46:07.964Z"
+    },
+    "https://amcu.gov.ua/news/do-uvahy-tovarystva-z-obmezhenoiu-vidpovidalnistiu-suskb-trans": {
+      "title": "До уваги товариства з обмеженою відповідальністю «Сускб-Транс»",
+      "url": "https://amcu.gov.ua/news/do-uvahy-tovarystva-z-obmezhenoiu-vidpovidalnistiu-suskb-trans",
+      "first_seen_at": "2026-12-21T09:36:55.987Z",
+      "last_seen_at": "2026-12-21T09:36:55.987Z"
+    },
+    "https://amcu.gov.ua/news/do-uvahy-tov-movi-khels": {
+      "title": "До уваги ТОВ «Мові Хелс»",
+      "url": "https://amcu.gov.ua/news/do-uvahy-tov-movi-khels",
+      "first_seen_at": "2026-12-21T09:36:57.283Z",
+      "last_seen_at": "2026-12-21T09:36:57.283Z"
+    },
+    "https://amcu.gov.ua/napryami/vycherpnyi-perelik-sprav-iaki-z-01012024-perebuvaiut-na-rozghliadi-v-amku/spravy-2026-roku/hruden-2026/rozpochato-rozghliad-spravy-145-2613219-26": {
+      "title": "Розпочато розгляд справи № 145-26.13/219-26",
+      "url": "https://amcu.gov.ua/napryami/vycherpnyi-perelik-sprav-iaki-z-01012024-perebuvaiut-na-rozghliadi-v-amku/spravy-2026-roku/hruden-2026/rozpochato-rozghliad-spravy-145-2613219-26",
+      "first_seen_at": "2026-12-21T09:36:59.650Z",
+      "last_seen_at": "2026-12-21T09:36:59.650Z"
+    },
+    "https://amcu.gov.ua/news/do-uvahy-tov-beveridzh-tridinh-kompani": {
+      "title": "До уваги ТОВ «БЕВЕРІДЖ ТРЙДІНГ КОМПАНІ»",
+      "url": "https://amcu.gov.ua/news/do-uvahy-tov-beveridzh-tridinh-kompani",
+      "first_seen_at": "2026-12-21T09:37:00.772Z",
+      "last_seen_at": "2026-12-21T09:37:00.772Z"
+    },
+    "https://amcu.gov.ua/news/amku-naholoshuie-na-rozvytku-konkurentsii-pid-chas-realizatsii-prohramy-medychnykh-harantii-u-2027-rotsi": {
+      "title": "АМКУ наголошує на розвитку конкуренції під час реалізації Програми медичних гарантій у 2027 році",
+      "url": "https://amcu.gov.ua/news/amku-naholoshuie-na-rozvytku-konkurentsii-pid-chas-realizatsii-prohramy-medychnykh-harantii-u-2027-rotsi",
+      "first_seen_at": "2026-12-21T09:37:01.881Z",
+      "last_seen_at": "2026-12-21T09:37:01.881Z"
+    },
+    "https://amcu.gov.ua/news/zakhody-kontroliu-na-rynku-diietychnykh-dobavok-amku-oshtrafuvav-tovarystvo-za-nedobrosovisnu-konkurentsiiu": {
+      "title": "Заходи контролю на ринку дієтичних добавок: АМКУ оштрафував товариство за недобросовісну конкуренцію",
+      "url": "https://amcu.gov.ua/news/zakhody-kontroliu-na-rynku-diietychnykh-dobavok-amku-oshtrafuvav-tovarystvo-za-nedobrosovisnu-konkurentsiiu",
+      "first_seen_at": "2026-12-21T09:37:04.644Z",
+      "last_seen_at": "2026-12-21T09:37:04.644Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-130-2613182-26-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-ta-rozghliad-zaznachenoi-spravy-na-zasidanni": {
+      "title": "Інформація про попередні висновки у справі № 130-26.13/182-26  про порушення законодавства про захист економічної конкуренції та розгляд зазначеної справи на засіданні Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-130-2613182-26-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-ta-rozghliad-zaznachenoi-spravy-na-zasidanni",
+      "first_seen_at": "2026-12-21T09:37:09.445Z",
+      "last_seen_at": "2026-12-21T09:37:09.445Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-130-2613183-26-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-ta-rozghliad-zaznachenoi-spravy-na-zasidanni": {
+      "title": "Інформація про попередні висновки у справі № 130-26.13/183-26  про порушення законодавства про захист економічної конкуренції та розгляд зазначеної справи на засіданні Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-130-2613183-26-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-ta-rozghliad-zaznachenoi-spravy-na-zasidanni",
+      "first_seen_at": "2026-12-21T09:37:10.294Z",
+      "last_seen_at": "2026-12-21T09:37:10.294Z"
+    },
+    "https://amcu.gov.ua/news/amku-oshtrafuvav-za-zmovu-pid-chas-zakupivel-spetsialnykh-zakhysnykh-kostiumiv-dlia-dsns": {
+      "title": "АМКУ оштрафував на 12,6 млн за змову на закупівлях спеціальних захисних костюмів для ДСНС",
+      "url": "https://amcu.gov.ua/news/amku-oshtrafuvav-za-zmovu-pid-chas-zakupivel-spetsialnykh-zakhysnykh-kostiumiv-dlia-dsns",
+      "first_seen_at": "2026-12-21T09:37:11.457Z",
+      "last_seen_at": "2026-12-21T09:37:11.457Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-rishennia-amku-17122026": {
+      "title": "Інформація про рішення АМКУ 17.12.2026",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-rishennia-amku-17122026",
+      "first_seen_at": "2026-12-21T09:37:12.260Z",
+      "last_seen_at": "2026-12-21T09:37:12.260Z"
+    },
+    "https://amcu.gov.ua/gromadskosti/zvernennya-gromadyan/informaciya-pro-stan-roboti-zi-zvernennyami-gromadyan-v-komiteti/zvit-2026": {
+      "title": "Звіт 2026",
+      "url": "https://amcu.gov.ua/gromadskosti/zvernennya-gromadyan/informaciya-pro-stan-roboti-zi-zvernennyami-gromadyan-v-komiteti/zvit-2026",
+      "first_seen_at": "2026-12-21T09:37:18.323Z",
+      "last_seen_at": "2026-12-21T09:37:18.323Z"
+    },
+    "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-17122026": {
+      "title": "Проєкт порядку денного засідання АМКУ 17.12.2026",
+      "url": "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-17122026",
+      "first_seen_at": "2026-12-21T09:37:19.211Z",
+      "last_seen_at": "2026-12-21T09:37:19.211Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-145-261390-26-ta-rozghliad-zaznachenoi-spravy-na-zasidanni-tymchasovoi": {
+      "title": "Інформація про попередні висновки у справі про порушення законодавства про захист економічної конкуренції № 145-26.13/90-26 та розгляд зазначеної справи на засіданні Тимчасової адміністративної колегії Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-145-261390-26-ta-rozghliad-zaznachenoi-spravy-na-zasidanni-tymchasovoi",
+      "first_seen_at": "2026-12-21T09:37:23.087Z",
+      "last_seen_at": "2026-12-21T09:37:23.087Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-145-2613175-26-ta-rozghliad-zaznachenoi-spravy-na-zasidanni-tymchasovoi": {
+      "title": "Інформація про попередні висновки у справі про порушення законодавства про захист економічної конкуренції № 145-26.13/175-26 та розгляд зазначеної справи на засіданні Тимчасової адміністративної колегії Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-145-2613175-26-ta-rozghliad-zaznachenoi-spravy-na-zasidanni-tymchasovoi",
+      "first_seen_at": "2026-12-21T09:37:23.891Z",
+      "last_seen_at": "2026-12-21T09:37:23.891Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-145-261383-26-ta-rozghliad-zaznachenoi-spravy-na-zasidanni-tymchasovoi": {
+      "title": "Інформація про попередні висновки у справі про порушення законодавства про захист економічної конкуренції № 145-26.13/83-26 та розгляд зазначеної справи на засіданні Тимчасової адміністративної колегії Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-145-261383-26-ta-rozghliad-zaznachenoi-spravy-na-zasidanni-tymchasovoi",
+      "first_seen_at": "2026-12-21T09:37:25.033Z",
+      "last_seen_at": "2026-12-21T09:37:25.033Z"
+    },
+    "https://amcu.gov.ua/news/tak-amku-oshtrafuvala-teplopostachalnu-orhanizatsiiu-za-zlovzhyvannia-monopolnym-dominuiuchym-stanovyshchem": {
+      "title": "ТАК АМКУ оштрафувала теплопостачальну організацію за зловживання монопольним (домінуючим) становищем",
+      "url": "https://amcu.gov.ua/news/tak-amku-oshtrafuvala-teplopostachalnu-orhanizatsiiu-za-zlovzhyvannia-monopolnym-dominuiuchym-stanovyshchem",
+      "first_seen_at": "2026-12-21T09:37:25.868Z",
+      "last_seen_at": "2026-12-21T09:37:25.868Z"
+    },
+    "https://amcu.gov.ua/news/tak-amku-oshtrafuvala-11-subiektiv-hospodariuvannia-za-zmovy-u-torhakh-ta-auktsionakh": {
+      "title": "ТАК АМКУ оштрафувала 11 суб’єктів господарювання за змови у торгах та аукціонах",
+      "url": "https://amcu.gov.ua/news/tak-amku-oshtrafuvala-11-subiektiv-hospodariuvannia-za-zmovy-u-torhakh-ta-auktsionakh",
+      "first_seen_at": "2026-12-21T09:37:26.708Z",
+      "last_seen_at": "2026-12-21T09:37:26.708Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-rishennia-tak-amku-15122026": {
+      "title": "Інформація про рішення ТАК АМКУ 15.12.2026",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-rishennia-tak-amku-15122026",
+      "first_seen_at": "2026-12-21T09:37:29.063Z",
+      "last_seen_at": "2026-12-21T09:37:29.063Z"
+    },
+    "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-145-2613190-26-ta-rozghliad-zaznachenoi-spravy-na-zasidanni": {
+      "title": "Інформація про попередні висновки у справі про порушення законодавства про захист економічної конкуренції №145-26.13/190-26 та розгляд зазначеної справи на засіданні Тимчасової адміністративної колегії Антимонопольного комітету України",
+      "url": "https://amcu.gov.ua/news/informatsiia-pro-poperedni-vysnovky-u-spravi-pro-porushennia-zakonodavstva-pro-zakhyst-ekonomichnoi-konkurentsii-145-2613190-26-ta-rozghliad-zaznachenoi-spravy-na-zasidanni",
+      "first_seen_at": "2026-12-21T09:37:29.929Z",
+      "last_seen_at": "2026-12-21T09:37:29.929Z"
+    },
+    "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-tak-amku-15122026": {
+      "title": "Проєкт порядку денного засідання ТАК АМКУ 15.12.2026",
+      "url": "https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-tak-amku-15122026",
+      "first_seen_at": "2026-12-21T09:37:30.855Z",
+      "last_seen_at": "2026-12-21T09:37:30.855Z"
+    },
+    "https://amcu.gov.ua/news/do-uvahy-fop-skepskoi-natalii-mykolaivny": {
+      "title": "До уваги ФОП СКЕПСЬКОЇ Наталії Миколаївни",
+      "url": "https://amcu.gov.ua/news/do-uvahy-fop-skepskoi-natalii-mykolaivny",
+      "first_seen_at": "2026-12-21T09:37:31.682Z",
+      "last_seen_at": "2026-12-21T09:37:31.682Z"
+    },
+    "https://amcu.gov.ua/news/do-uvahy-tovarystva-z-obmezhenoiu-vidpovidalnistiu-iuvas-treid": {
+      "title": "До уваги товариства з обмеженою відповідальністю «ЮВАС-ТРЕЙД»",
+      "url": "https://amcu.gov.ua/news/do-uvahy-tovarystva-z-obmezhenoiu-vidpovidalnistiu-iuvas-treid",
+      "first_seen_at": "2026-12-21T09:37:32.832Z",
+      "last_seen_at": "2026-12-21T09:37:32.832Z"
     }
   },
   "last_run": {
-    "at": "2026-12-14T20:46:09.334Z",
+    "at": "2026-12-21T09:37:33.880Z",
     "period": {
       "mode": "weekly",
-      "from": "2026-12-07",
-      "to": "2026-12-13",
-      "label": "2026-12-07 — 2026-12-13"
+      "from": "2026-12-14",
+      "to": "2026-12-20",
+      "label": "2026-12-14 — 2026-12-20"
     },
-    "digest_key": "weekly:2026-12-07:2026-12-13",
-    "timeline_items": 18,
-    "pharma_candidates": 5,
-    "html_candidates": 5,
-    "pdf_fallback_checked": 0,
+    "digest_key": "weekly:2026-12-14:2026-12-20",
+    "timeline_items": 22,
+    "pharma_candidates": 6,
+    "html_candidates": 6,
+    "pdf_fallback_checked": 3,
     "pdf_fallback_candidates": 0,
     "pdf_fallback_critical_errors": 0,
-    "relevant_events": 5,
-    "gemini_calls": 5,
+    "relevant_events": 6,
+    "gemini_calls": 6,
     "email_sent": true,
     "technically_complete": true,
     "budget_exceeded": false,
